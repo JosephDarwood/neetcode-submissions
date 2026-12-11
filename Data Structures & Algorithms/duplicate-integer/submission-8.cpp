@@ -1,0 +1,11 @@
+class Solution {
+public:
+    bool hasDuplicate(vector<int>& nums) {
+        std::unordered_set<int> us; 
+        for(int i : nums){
+            if(us.contains(i)) return true;
+            us.insert(i);
+        }
+        return false;
+    }
+};
